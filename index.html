@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Engi Secret | لكل رائحة شخصية</title>
+<style>
+  :root {
+    --primary-pink: #E9A3B8;
+    --soft-blush: #F7E4EA;
+    --aqua-mist: #9ED9DE;
+    --mint-veil: #C7E4D0;
+    --cherie-red: #D94A4E;
+    --text-dark: #333333;
+    --text-light: #666666;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+  body { background-color: #FAFAFA; color: var(--text-dark); line-height: 1.6; }
+
+  /* Navigation */
+  header { background-color: #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
+  .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; }
+  .logo { font-size: 24px; font-weight: bold; color: var(--cherie-red); letter-spacing: 2px; }
+  .nav-links { list-style: none; display: flex; gap: 20px; }
+  .nav-links a { text-decoration: none; color: var(--text-dark); font-weight: 500; transition: color 0.3s; }
+  .nav-links a:hover { color: var(--primary-pink); }
+
+  /* Hero Section */
+  .hero { background: linear-gradient(135deg, var(--soft-blush) 0%, #FFFFFF 100%); padding: 80px 20px; text-align: center; }
+  .hero-content { max-width: 800px; margin: 0 auto; }
+  .hero h1 { font-size: 42px; color: var(--cherie-red); margin-bottom: 20px; }
+  .hero p { font-size: 18px; color: var(--text-light); margin-bottom: 30px; }
+  .cta-btn { display: inline-block; background-color: var(--cherie-red); color: #ffffff; padding: 14px 32px; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 16px; transition: all 0.3s; }
+  .cta-btn:hover { background-color: #b8383c; transform: translateY(-2px); }
+
+  /* Products Grid */
+  .products-section { max-width: 1200px; margin: 60px auto; padding: 0 20px; }
+  .section-title { text-align: center; font-size: 32px; margin-bottom: 40px; color: var(--text-dark); }
+  .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 30px; }
+  .product-card { background: #ffffff; border-radius: 15px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05); transition: transform 0.3s; text-align: center; padding: 25px 20px; border-top: 5px solid var(--primary-pink); }
+  .product-card:hover { transform: translateY(-5px); }
+
+  .product-card.novella { border-top-color: #F2D98D; }
+  .product-card.seta { border-top-color: #F7E4EA; }
+  .product-card.chic { border-top-color: #9ED9DE; }
+  .product-card.kymber { border-top-color: #F2D98D; }
+  .product-card.velour { border-top-color: #C7E4D0; }
+  .product-card.dolce { border-top-color: #E9A3B8; }
+  .product-card.fiori { border-top-color: #D8B8DF; }
+  .product-card.siren { border-top-color: #9ED9DE; }
+  .product-card.cherie { border-top-color: #D94A4E; }
+
+  .product-title { font-size: 22px; margin-bottom: 10px; }
+  .product-desc { font-size: 14px; color: var(--text-light); margin-bottom: 20px; }
+  .btn-secondary { display: inline-block; padding: 8px 20px; border: 2px solid var(--cherie-red); color: var(--cherie-red); border-radius: 20px; text-decoration: none; font-weight: 500; transition: all 0.3s; }
+  .btn-secondary:hover { background-color: var(--cherie-red); color: #ffffff; }
+
+  /* About Section */
+  .about-section { background-color: #ffffff; padding: 60px 20px; margin-top: 60px; }
+  .about-container { max-width: 800px; margin: 0 auto; text-align: center; }
+  .about-container h2 { font-size: 30px; color: var(--cherie-red); margin-bottom: 20px; }
+  .about-container p { font-size: 16px; color: var(--text-light); line-height: 1.8; }
+
+  /* Footer */
+  footer { background-color: #333333; color: #ffffff; padding: 40px 20px; text-align: center; }
+  footer p { font-size: 14px; color: #aaa; margin-top: 10px; }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="logo">ENGI SECRET</div>
+      <ul class="nav-links">
+        <li><a href="#hero">الرئيسية</a></li>
+        <li><a href="#products">التشكيلة</a></li>
+        <li><a href="#about">عن العلامة</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1>لكل رائحة... شخصية تعبر عنكِ</h1>
+      <p>مجموعة معطرات الشعر الملونة المصممة لتعبر عن كل لحظة ومزاج في حياتكِ. اكتشفي العطر الذي يمثلكِ اليوم.</p>
+      <a href="#products" class="cta-btn">تسوقي التشكيلة الآن</a>
+    </div>
+  </section>
+
+  <section class="products-section" id="products">
+    <h2 class="section-title">تشكيلة عطور الشعر</h2>
+    <div class="products-grid">
+      <div class="product-card novella">
+        <h3 class="product-title">Novella</h3>
+        <p class="product-desc">قصة أنوثة كلاسيكية ساحرة برائحة دافئة وجذابة.</p>
+        <a href="#" class="btn-secondary">اكتشفي المزيد</a>
+      </div>
+      <div class="product-card seta">
+        <h3 class="product-title">Seta</h3>
+        <p class="product-desc">لمسة حريرية ناعمة ورقيقة لمزاج هادئ ورومانسي.</p>
+        <a href="#" class="btn-secondary">اكتشفي المزيد</a>
+      </div>
+      <div class="product-card chic">
+        <h3 class="product-title">Chic</h3>
+        <p class="product-desc">إطلالة عصرية وجريئة تعكس الثقة والأناقة.</p>
+        <a href="#" class="btn-secondary">اكتشفي المزيد</a>
+      </div>
+      <div class="product-card kymber">
+        <h3 class="product-title">Kymber</h3>
+        <p class="product-desc">جاذبية دافئة ومتألقة تلفت الأنظار في كل مكان.</p>
+        <a href="#" class="btn-secondary">اكتشفي المزيد</a>
+      </div>
+      <div class="product-card velour">
+        <h3 class="product-title">Velour</h3>
+        <p class="product-desc">هدوء وانتعاش مخملي مع نفحات الطبيعة المبهجة.</p>
+        <a href="#" class="btn-secondary">اكتشفي المزيد</a>
+      </div>
+      <div class="product-card dolce">
+        <h3 class="product-title">Dolce</h3>
+        <p class="product-desc">عذوبة وحلاوة لا تُنسى تعبر عن الأنوثة الناعمة.</p>
+        <a href="#" class="btn-secondary">اكتشفي المزيد</a>
+      </div>
+      <div class="product-card fiori">
+        <h3 class="product-title">Fiori</h3>
+        <p class="product-desc">عبق الزهور المتفتحة لإحساس بالبهجة والانتعاش.</p>
+        <a href="#" class="btn-secondary">اكتشفي المزيد</a>
+      </div>
+      <div class="product-card siren">
+        <h3 class="product-title">Siren</h3>
+        <p class="product-desc">سحر خاص وغامض يضيف لمسة من الجاذبية الساحرة.</p>
+        <a href="#" class="btn-secondary">اكتشفي المزيد</a>
+      </div>
+      <div class="product-card cherie">
+        <h3 class="product-title">Cherie</h3>
+        <p class="product-desc">شغف وحيوية مليئة بالثقة والحضور القوي.</p>
+        <a href="#" class="btn-secondary">اكتشفي المزيد</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section" id="about">
+    <div class="about-container">
+      <h2>عن Engi Secret</h2>
+      <p>في Engi Secret، نؤمن أن الجمال اليومي يبدأ بالتعبير الحر عن الذات. جمعنا لكِ بين العطور الساحرة، الأناقة الأنثوية، والتصاميم المبهجة لتجدي دائماً العطر الذي يعكس حضوركِ واثقةً ومميزةً كل يوم.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="logo" style="color: #ffffff; margin-bottom: 10px;">ENGI SECRET</div>
+    <p>جميع الحقوق محفوظة © Engi Secret 2026</p>
+  </footer>
+
+</body>
+</html>
